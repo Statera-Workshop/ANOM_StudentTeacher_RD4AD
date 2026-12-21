@@ -1,0 +1,17 @@
+{
+ "name": "ua_rd4ad",
+ "group": "UNSUP_A",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, AUROC above 0.6",
+ "metric": "AUROC",
+ "value": 0.7275,
+ "chance": 0.5,
+ "first10_loss": 0.65942,
+ "last10_loss": 0.14207,
+ "gpu_h": 0.024,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-21 08:15",
+ "notes": "RD4AD (Deng & Li 2022): frozen teacher encoder, trainable one-class bottleneck (multi-scale fusion to 512 x 4 x 4) and reverse decoder to layer3/2/1 shapes, loss = 1 - cosine per position; score = max of the summed (1 - cos) maps; normal train 7433, test 6699 (4848 anomalies); steps 3000; seed 777"
+}
